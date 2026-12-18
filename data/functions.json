@@ -1,0 +1,7 @@
+[
+  { "id": "haldi",     "name": "Haldi",     "date": "Fri, 12 Feb 2027", "time": "10:00 am", "place": "Courtyard" },
+  { "id": "mehendi",   "name": "Mehendi",   "date": "Fri, 12 Feb 2027", "time": "4:00 pm",  "place": "Lawn" },
+  { "id": "sangeet",   "name": "Sangeet",   "date": "Sat, 13 Feb 2027", "time": "7:00 pm",  "place": "Main hall" },
+  { "id": "wedding",   "name": "Wedding",   "date": "Sun, 14 Feb 2027", "time": "9:30 am",  "place": "Mantapa" },
+  { "id": "reception", "name": "Reception", "date": "Sun, 14 Feb 2027", "time": "7:00 pm",  "place": "Main hall" }
+]

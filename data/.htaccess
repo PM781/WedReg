@@ -1,0 +1,4 @@
+# guest details should not be opened directly in the browser
+<Files "registrations.json">
+  Require all denied
+</Files>
